@@ -3,3 +3,6 @@
 
 # editor / logs
 *.log
+
+# local tooling
+.claude/
